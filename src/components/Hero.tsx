@@ -28,7 +28,7 @@ export default function Hero() {
 
           {/* Professional title */}
           <h2 className="mt-8 text-2xl font-semibold text-zinc-300 sm:text-3xl">
-            Building scalable backend systems.
+            Building reliable backend systems at scale.
           </h2>
 
           {/* Description */}
